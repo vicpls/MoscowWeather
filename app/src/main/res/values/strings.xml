@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">MoscowWeather</string>
+    <string name="feels_like">Feels like %1s \u2103</string>
+    <string name="hours_forecast">Hourly forecast</string>
+    <string name="api_key">fa8b3df74d4042b9aa7135114252304</string>
+    <string name="base_url">https://api.weatherapi.com/</string>
+    <string name="unknow_err">Unknow error.</string>
+    <string name="wind_template">%1sm/s</string>
+    <string name="precip_template">%1smm</string>
+    <string name="chance_rain_template">%1d%%</string>
+    <string name="day_template">d MMM</string>
+    <string name="title_day_template">d MMMM</string>
+    <string name="temp_template">+#.#;-#.#</string>
+    <string name="img_url_template">https:%1s</string>
+    <string name="speed_template">%.1f</string>
+    <string name="day_big_temperature">%1s \u2103</string>
+    <string name="day_forecast_temperature">%1s\u00B0</string>
+    <string name="humidity_template">%1d%%</string>
+    <string name="retry">Retry</string>
+    <string name="somthig_wrong">Something went wrong</string>
+    <string name="dismiss">Dismiss</string>
+
+
+</resources>

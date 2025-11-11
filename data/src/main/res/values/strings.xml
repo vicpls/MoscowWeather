@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="msk_lat">55.7569</string>
+    <string name="msk_lon">37.6151</string>
+    <string name="coordinates">%1s,%2s</string>
+</resources>
